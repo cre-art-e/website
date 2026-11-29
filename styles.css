@@ -188,9 +188,14 @@ body {
 
 .workshop-locations {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.25rem 2.5rem;
+  grid-template-columns: repeat(3, minmax(0, max-content));
+  justify-content: space-between;
+  gap: 2.25rem 2rem;
   margin-top: 1.85rem;
+  /* drei Orte: etwas breiter als der Textblock, mittig */
+  width: min(780px, calc(100vw - 3rem));
+  margin-left: 50%;
+  transform: translateX(-50%);
   text-align: left;
 }
 
@@ -239,7 +244,7 @@ body {
   gap: 0.1rem;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
   .workshop-locations {
     grid-template-columns: 1fr;
     gap: 2.5rem;
@@ -275,7 +280,7 @@ body {
   color: #999;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 860px) {
   .workshop-locations {
     display: none;
   }

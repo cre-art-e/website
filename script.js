@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // Handy: alle Termine beider Orte in EINER Liste, nach Datum sortiert, mit kleinem Ort-Etikett.
-  // Desktop zeigt weiter die zwei Spalten (Umschalten per CSS, max-width 680px).
+  // Desktop zeigt die Ort-Spalten (Umschalten per CSS, max-width 860px).
   (function chronologischeHandyListe() {
     var wrap = document.querySelector('.workshop-locations');
     if (!wrap) return;
