@@ -188,12 +188,12 @@ body {
 
 .workshop-locations {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, max-content));
-  justify-content: space-between;
-  gap: 2.25rem 2rem;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  justify-content: space-evenly;
+  gap: 2.75rem 2rem;
   margin-top: 1.85rem;
-  /* drei Orte: etwas breiter als der Textblock, mittig */
-  width: min(780px, calc(100vw - 3rem));
+  /* vier Orte als 2 × 2, etwas breiter als der Textblock, mittig */
+  width: min(720px, calc(100vw - 3rem));
   margin-left: 50%;
   transform: translateX(-50%);
   text-align: left;
